@@ -1,0 +1,248 @@
+:root {
+  font-size: 16px;
+  --blue: #7ed6df;
+  --light: #eef9fb;
+  --yellow: #fff6cc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 90vw;
+  margin: 0 auto;
+}
+
+/* HEADER */
+.header {
+  padding: 1.5rem 0;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-list {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 0.7em 1.6em;
+  border-radius: 2em;
+  text-decoration: none;
+  font-size: 1rem;
+  display: inline-block;
+}
+
+.primary {
+  background: var(--blue);
+  color: #fff;
+}
+
+.secondary {
+  background: #fff;
+  color: #000;
+}
+
+/* HERO */
+.hero {
+  min-height: 80vh;
+  background: url("../img/hero.jpg") center / cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.hero-text {
+  max-width: 40vw;
+  color: #fff;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.hero-desc {
+  color: #000;
+}
+
+/* ABOUT */
+.text-accent {
+  color: var(--blue);
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+/* SECTIONS */
+.section {
+  padding: 6rem 0;
+}
+
+.light {
+  background: var(--light);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* WORK WITH PEOPLE */
+.work {
+  background: var(--light); /* спільний синій фон */
+}
+
+.work-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+}
+
+/* text */
+.work h2 {
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  margin-bottom: 1rem;
+}
+
+.work p {
+  font-size: 1rem;
+  max-width: 35vw;
+}
+
+/* button placement */
+.btn-wrapper {
+  margin-top: 3rem;
+}
+
+/* image */
+.work img {
+  width: 40vw;
+  max-width: 500px;
+  height: auto;
+}
+
+.work-btn {
+  margin-left: 45%;
+  margin-top: 3rem;
+}
+
+/* SPLIT */
+.split {
+  display: flex;
+  align-items: center;
+  gap: 5vw;
+}
+
+.split.reverse {
+  flex-direction: row-reverse;
+}
+
+.split img {
+  width: 40vw;
+  max-width: 500px;
+  height: auto;
+}
+
+/* TEXT */
+h2 {
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  margin-bottom: 1rem;
+}
+
+p {
+  font-size: 1rem;
+}
+
+/* MISSION */
+.mission p {
+  font-size: 1.1rem;
+  max-width: 35vw;
+}
+
+.mission-box {
+  background: var(--light);
+  width: 80vw;
+  padding: 4rem 6rem;
+  margin-right: -20vw;
+  z-index: 2;
+}
+
+.mission img {
+  z-index: 3;
+}
+
+.mission-box p {
+  font-size: 1.1rem;
+}
+
+.btn-wrapper {
+  margin-top: 3rem;
+}
+
+/* DONATE */
+.donate {
+  background: #fff;
+}
+
+.padding-bottom {
+  padding-bottom: 2rem;
+}
+
+.counter {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin: 2rem 0;
+}
+
+/* FOOTER */
+.footer {
+  background: var(--yellow);
+  padding: 4rem 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 4rem;
+}
+
+.subscribe input {
+  width: 100%;
+  padding: 0.9em 1.4em;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  border-radius: 2em;
+  border: none;
+  background: #f1f1f1;
+  outline: none;
+}
+
+.subscribe input::placeholder {
+  color: #666;
+}
